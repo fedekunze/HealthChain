@@ -7,15 +7,15 @@
     "async-series": "0.0.1",
     "cb": "^0.1.0",
     "concat-stream": "^1.6.0",
-    "ipfs": "^0.26.0",
+    "ipfs": "^0.66.1",
     "ipfs-api": "^17.0.0",
     "react": "^16.1.1",
     "react-bootstrap": "^0.31.5",
     "react-dom": "^16.1.1",
-    "react-scripts": "1.0.17",
+    "react-scripts": "5.0.1",
     "safe-buffer": "^5.1.1",
-    "sha.js": "^2.4.9",
-    "uport-connect": "^0.7.0"
+    "sha.js": "^2.4.12",
+    "uport-connect": "^1.1.11"
   },
   "scripts": {
     "start": "react-scripts start",
